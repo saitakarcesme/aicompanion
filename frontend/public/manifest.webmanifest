@@ -1,0 +1,19 @@
+{
+  "name": "AURA Local Companion",
+  "short_name": "AURA",
+  "description": "A local voice companion powered by your PC.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f0f0d",
+  "theme_color": "#0f0f0d",
+  "icons": [
+    {
+      "src": "/aura-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

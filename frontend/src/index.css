@@ -1,0 +1,43 @@
+:root {
+  --bg: #0f0f0d;
+  --panel: #1b1a18;
+  --panel-soft: #23211e;
+  --line: #3a362f;
+  --text: #f1ece3;
+  --text-strong: #fffaf0;
+  --muted: #a8a095;
+  --accent: #49d3b4;
+  --accent-warm: #ffbe66;
+  --danger: #ff6b6b;
+  --sans: Inter, ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+
+  font-family: var(--sans);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100svh;
+  margin: 0;
+  overflow-x: hidden;
+  overscroll-behavior-y: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+select,
+input,
+textarea {
+  font-family: inherit;
+}
